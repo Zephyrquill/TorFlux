@@ -1,2 +1,2 @@
 # TorFlux
-TorFlux, hızlı, hafif ve modern bir açık kaynak torrent istemcisidir. Güvenilir, verimli ve kullanıcı odaklı bir torrent deneyimi sunmak için tasarlanmıştır.
+TorFlux is a fast, lightweight and modern open-source torrent client. It is designed to provide a reliable, efficient and user-focused torrent experience.
